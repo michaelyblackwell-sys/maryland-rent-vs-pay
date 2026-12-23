@@ -1,0 +1,25 @@
+county_fips,county_name,region,oews_area_code,hud_area_fy2027,hud_area_fy2022
+24001,Allegany County,Western Maryland,2400006,Allegany County (nonmetro),Cumberland MD-WV MSA
+24003,Anne Arundel County,Central Maryland,12580,Baltimore-Columbia-Towson MSA,Baltimore-Columbia-Towson MSA
+24005,Baltimore County,Central Maryland,12580,Baltimore-Columbia-Towson MSA,Baltimore-Columbia-Towson MSA
+24009,Calvert County,Southern Maryland,30500,Calvert County HMFA,Washington-Arlington-Alexandria HMFA
+24011,Caroline County,Upper Shore,2400006,Caroline County (nonmetro),Caroline County (nonmetro)
+24013,Carroll County,Central Maryland,12580,Baltimore-Columbia-Towson MSA,Baltimore-Columbia-Towson MSA
+24015,Cecil County,Susquehanna,37980,Philadelphia-Camden-Wilmington MSA,Philadelphia-Camden-Wilmington MSA
+24017,Charles County,Southern Maryland,47900,Washington-Arlington-Alexandria HMFA,Washington-Arlington-Alexandria HMFA
+24019,Dorchester County,Upper Shore,2400006,Dorchester County (nonmetro),Dorchester County (nonmetro)
+24021,Frederick County,Capital Region,47900,Washington-Arlington-Alexandria HMFA,Washington-Arlington-Alexandria HMFA
+24023,Garrett County,Western Maryland,2400006,Garrett County (nonmetro),Garrett County (nonmetro)
+24025,Harford County,Susquehanna,12580,Baltimore-Columbia-Towson MSA,Baltimore-Columbia-Towson MSA
+24027,Howard County,Central Maryland,12580,Baltimore-Columbia-Towson MSA,Baltimore-Columbia-Towson MSA
+24029,Kent County,Upper Shore,2400006,Kent County (nonmetro),Kent County (nonmetro)
+24031,Montgomery County,Capital Region,47900,Washington-Arlington-Alexandria HMFA,Washington-Arlington-Alexandria HMFA
+24033,Prince George's County,Capital Region,47900,Washington-Arlington-Alexandria HMFA,Washington-Arlington-Alexandria HMFA
+24035,Queen Anne's County,Upper Shore,12580,Baltimore-Columbia-Towson MSA,Baltimore-Columbia-Towson MSA
+24037,St. Mary's County,Southern Maryland,30500,St. Mary's County HMFA,California-Lexington Park MSA
+24039,Somerset County,Lower Shore,41540,Somerset County HMFA,Somerset County HMFA
+24041,Talbot County,Upper Shore,2400006,Talbot County (nonmetro),Talbot County (nonmetro)
+24043,Washington County,Western Maryland,25180,Hagerstown HMFA,Hagerstown HMFA
+24045,Wicomico County,Lower Shore,41540,Salisbury HMFA,Salisbury HMFA
+24047,Worcester County,Lower Shore,2400006,Worcester County (nonmetro),Worcester County HMFA
+24510,Baltimore City,Central Maryland,12580,Baltimore-Columbia-Towson MSA,Baltimore-Columbia-Towson MSA

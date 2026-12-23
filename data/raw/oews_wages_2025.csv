@@ -1,0 +1,39 @@
+oews_area_code,oews_area_name,soc_code,occupation,wage_year,annual_p10,annual_median,annual_p90
+2400000,Maryland (statewide),15-2051,Data Scientists,2025,77930,136370,213270
+12580,Baltimore-Columbia-Towson MD,15-2051,Data Scientists,2025,76820,134320,227250
+25180,Hagerstown-Martinsburg MD-WV,15-2051,Data Scientists,2025,76080,97190,170170
+30500,Lexington Park MD,15-2051,Data Scientists,2025,75590,129020,165490
+37980,Philadelphia-Camden-Wilmington PA-NJ-DE-MD,15-2051,Data Scientists,2025,67950,109910,181560
+47900,Washington-Arlington-Alexandria DC-VA-MD-WV,15-2051,Data Scientists,2025,85250,132200,212320
+2400000,Maryland (statewide),13-1111,Management Analysts,2025,73030,121680,162090
+12580,Baltimore-Columbia-Towson MD,13-1111,Management Analysts,2025,72240,117750,163890
+25180,Hagerstown-Martinsburg MD-WV,13-1111,Management Analysts,2025,65120,104330,156750
+30500,Lexington Park MD,13-1111,Management Analysts,2025,76980,130020,171950
+2400006,Maryland nonmetropolitan area,13-1111,Management Analysts,2025,43290,78580,150950
+37980,Philadelphia-Camden-Wilmington PA-NJ-DE-MD,13-1111,Management Analysts,2025,59540,100920,165840
+41540,Salisbury MD,13-1111,Management Analysts,2025,59770,90700,148200
+47900,Washington-Arlington-Alexandria DC-VA-MD-WV,13-1111,Management Analysts,2025,78970,126830,181280
+2400000,Maryland (statewide),15-1211,Computer Systems Analysts,2025,69610,113610,171400
+12580,Baltimore-Columbia-Towson MD,15-1211,Computer Systems Analysts,2025,69310,108980,176570
+25180,Hagerstown-Martinsburg MD-WV,15-1211,Computer Systems Analysts,2025,49610,93620,152990
+30500,Lexington Park MD,15-1211,Computer Systems Analysts,2025,64810,101630,163810
+2400006,Maryland nonmetropolitan area,15-1211,Computer Systems Analysts,2025,51560,99530,162110
+37980,Philadelphia-Camden-Wilmington PA-NJ-DE-MD,15-1211,Computer Systems Analysts,2025,72150,105050,156870
+41540,Salisbury MD,15-1211,Computer Systems Analysts,2025,66810,100100,160610
+47900,Washington-Arlington-Alexandria DC-VA-MD-WV,15-1211,Computer Systems Analysts,2025,77910,127040,195120
+2400000,Maryland (statewide),13-1161,Market Research Analysts and Marketing Specialists,2025,41600,76370,145600
+12580,Baltimore-Columbia-Towson MD,13-1161,Market Research Analysts and Marketing Specialists,2025,45450,74620,137970
+25180,Hagerstown-Martinsburg MD-WV,13-1161,Market Research Analysts and Marketing Specialists,2025,37680,64470,116710
+30500,Lexington Park MD,13-1161,Market Research Analysts and Marketing Specialists,2025,39340,73320,131110
+2400006,Maryland nonmetropolitan area,13-1161,Market Research Analysts and Marketing Specialists,2025,38150,59460,112490
+37980,Philadelphia-Camden-Wilmington PA-NJ-DE-MD,13-1161,Market Research Analysts and Marketing Specialists,2025,44950,79420,143060
+41540,Salisbury MD,13-1161,Market Research Analysts and Marketing Specialists,2025,40930,61990,94160
+47900,Washington-Arlington-Alexandria DC-VA-MD-WV,13-1161,Market Research Analysts and Marketing Specialists,2025,50500,87160,162020
+2400000,Maryland (statewide),15-2031,Operations Research Analysts,2025,55880,97410,180750
+12580,Baltimore-Columbia-Towson MD,15-2031,Operations Research Analysts,2025,55790,94440,184100
+25180,Hagerstown-Martinsburg MD-WV,15-2031,Operations Research Analysts,2025,41600,63520,127660
+30500,Lexington Park MD,15-2031,Operations Research Analysts,2025,75270,135300,185220
+2400006,Maryland nonmetropolitan area,15-2031,Operations Research Analysts,2025,54340,75070,150710
+37980,Philadelphia-Camden-Wilmington PA-NJ-DE-MD,15-2031,Operations Research Analysts,2025,63030,100460,142010
+41540,Salisbury MD,15-2031,Operations Research Analysts,2025,47270,67160,132680
+47900,Washington-Arlington-Alexandria DC-VA-MD-WV,15-2031,Operations Research Analysts,2025,69910,127600,194900

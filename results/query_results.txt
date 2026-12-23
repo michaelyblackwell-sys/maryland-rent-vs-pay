@@ -1,0 +1,186 @@
+
+--- Q1 ---
+county_name | region | fmr_1br_2027 | entry_annual_pay | rent_share_of_gross | rent_share_of_take_home | passes_30_rule | passes_50_30_20
+Somerset County | Lower Shore | 910 | 53695.0 | 0.203 | 0.262 | Pass | Fail
+Washington County | Western Maryland | 982 | 54018.0 | 0.218 | 0.281 | Pass | Fail
+Garrett County | Western Maryland | 877 | 46835.0 | 0.225 | 0.285 | Pass | Fail
+Allegany County | Western Maryland | 888 | 46835.0 | 0.228 | 0.291 | Pass | Fail
+Wicomico County | Lower Shore | 1102 | 53695.0 | 0.246 | 0.318 | Pass | Fail
+Dorchester County | Upper Shore | 970 | 46835.0 | 0.249 | 0.318 | Pass | Fail
+Worcester County | Lower Shore | 995 | 46835.0 | 0.255 | 0.322 | Pass | Fail
+Caroline County | Upper Shore | 1009 | 46835.0 | 0.259 | 0.33 | Pass | Fail
+Kent County | Upper Shore | 1140 | 46835.0 | 0.292 | 0.374 | Pass | Fail
+St. Mary's County | Southern Maryland | 1642 | 66398.0 | 0.297 | 0.388 | Pass | Fail
+Calvert County | Southern Maryland | 1666 | 66398.0 | 0.301 | 0.393 | Fail | Fail
+Cecil County | Susquehanna | 1558 | 61524.0 | 0.304 | 0.393 | Fail | Fail
+Anne Arundel County | Central Maryland | 1625 | 63922.0 | 0.305 | 0.395 | Fail | Fail
+Baltimore County | Central Maryland | 1625 | 63922.0 | 0.305 | 0.398 | Fail | Fail
+Carroll County | Central Maryland | 1625 | 63922.0 | 0.305 | 0.397 | Fail | Fail
+Harford County | Susquehanna | 1625 | 63922.0 | 0.305 | 0.397 | Fail | Fail
+Howard County | Central Maryland | 1625 | 63922.0 | 0.305 | 0.398 | Fail | Fail
+Queen Anne's County | Upper Shore | 1625 | 63922.0 | 0.305 | 0.398 | Fail | Fail
+Baltimore City | Central Maryland | 1625 | 63922.0 | 0.305 | 0.398 | Fail | Fail
+Talbot County | Upper Shore | 1260 | 46835.0 | 0.323 | 0.409 | Fail | Fail
+Charles County | Southern Maryland | 2204 | 72508.0 | 0.365 | 0.483 | Fail | Fail
+Frederick County | Capital Region | 2204 | 72508.0 | 0.365 | 0.481 | Fail | Fail
+Montgomery County | Capital Region | 2204 | 72508.0 | 0.365 | 0.484 | Fail | Fail
+Prince George's County | Capital Region | 2204 | 72508.0 | 0.365 | 0.484 | Fail | Fail
+
+--- Q2 ---
+counties_passing_30_rule | counties_passing_50_30_20 | counties_passing_both | counties_total
+10 | 0 | 0 | 24
+
+--- Q3 ---
+county_name | fmr_1br_2027 | max_rent_30_rule | over_30_rule_by | max_rent_50_30_20 | over_50_30_20_by
+Montgomery County | 2204 | 1813.0 | 391.0 | 1377.0 | 827.0
+Prince George's County | 2204 | 1813.0 | 391.0 | 1377.0 | 827.0
+Charles County | 2204 | 1813.0 | 391.0 | 1382.0 | 822.0
+Frederick County | 2204 | 1813.0 | 391.0 | 1393.0 | 811.0
+Talbot County | 1260 | 1171.0 | 89.0 | 641.0 | 619.0
+Kent County | 1140 | 1171.0 | -31.0 | 626.0 | 514.0
+Baltimore County | 1625 | 1598.0 | 27.0 | 1143.0 | 482.0
+Howard County | 1625 | 1598.0 | 27.0 | 1143.0 | 482.0
+Queen Anne's County | 1625 | 1598.0 | 27.0 | 1143.0 | 482.0
+Baltimore City | 1625 | 1598.0 | 27.0 | 1143.0 | 482.0
+Carroll County | 1625 | 1598.0 | 27.0 | 1147.0 | 478.0
+Harford County | 1625 | 1598.0 | 27.0 | 1147.0 | 478.0
+Cecil County | 1558 | 1538.0 | 20.0 | 1081.0 | 477.0
+Anne Arundel County | 1625 | 1598.0 | 27.0 | 1154.0 | 471.0
+Calvert County | 1666 | 1660.0 | 6.0 | 1218.0 | 448.0
+St. Mary's County | 1642 | 1660.0 | -18.0 | 1218.0 | 424.0
+Caroline County | 1009 | 1171.0 | -162.0 | 628.0 | 381.0
+Worcester County | 995 | 1171.0 | -176.0 | 644.0 | 351.0
+Dorchester County | 970 | 1171.0 | -201.0 | 626.0 | 344.0
+Wicomico County | 1102 | 1342.0 | -240.0 | 835.0 | 267.0
+Allegany County | 888 | 1171.0 | -283.0 | 628.0 | 260.0
+Garrett County | 877 | 1171.0 | -294.0 | 637.0 | 240.0
+Washington County | 982 | 1350.0 | -368.0 | 849.0 | 133.0
+Somerset County | 910 | 1342.0 | -432.0 | 835.0 | 75.0
+
+--- Q4 ---
+region | counties | avg_1br_rent | avg_entry_pay | avg_rent_share
+Western Maryland | 3 | 916.0 | 49229.0 | 0.224
+Lower Shore | 3 | 1002.0 | 51408.0 | 0.235
+Upper Shore | 5 | 1201.0 | 50252.0 | 0.286
+Susquehanna | 2 | 1592.0 | 62723.0 | 0.304
+Central Maryland | 5 | 1625.0 | 63922.0 | 0.305
+Southern Maryland | 3 | 1837.0 | 68435.0 | 0.321
+Capital Region | 3 | 2204.0 | 72508.0 | 0.365
+
+--- Q5 ---
+county_name | rent_2022 | rent_2026 | rent_2027 | share_2022 | share_2027 | salary_needed_2022 | salary_needed_2027 | pct_change_2022_2027 | rank_fastest_rising
+Allegany County | 606 | 823 | 888 | 0.155 | 0.228 | 24200.0 | 35500.0 | 46.5 | 1
+St. Mary's County | 1126 | 1672 | 1642 | 0.204 | 0.297 | 45000.0 | 65700.0 | 45.8 | 2
+Cecil County | 1071 | 1520 | 1558 | 0.209 | 0.304 | 42800.0 | 62300.0 | 45.5 | 3
+Kent County | 785 | 1137 | 1140 | 0.201 | 0.292 | 31400.0 | 45600.0 | 45.2 | 4
+Anne Arundel County | 1124 | 1511 | 1625 | 0.211 | 0.305 | 45000.0 | 65000.0 | 44.6 | 5
+Baltimore City | 1124 | 1511 | 1625 | 0.211 | 0.305 | 45000.0 | 65000.0 | 44.6 | 5
+Baltimore County | 1124 | 1511 | 1625 | 0.211 | 0.305 | 45000.0 | 65000.0 | 44.6 | 5
+Carroll County | 1124 | 1511 | 1625 | 0.211 | 0.305 | 45000.0 | 65000.0 | 44.6 | 5
+Harford County | 1124 | 1511 | 1625 | 0.211 | 0.305 | 45000.0 | 65000.0 | 44.6 | 5
+Howard County | 1124 | 1511 | 1625 | 0.211 | 0.305 | 45000.0 | 65000.0 | 44.6 | 5
+Queen Anne's County | 1124 | 1511 | 1625 | 0.211 | 0.305 | 45000.0 | 65000.0 | 44.6 | 5
+Charles County | 1567 | 2015 | 2204 | 0.259 | 0.365 | 62700.0 | 88200.0 | 40.7 | 12
+Frederick County | 1567 | 2015 | 2204 | 0.259 | 0.365 | 62700.0 | 88200.0 | 40.7 | 12
+Montgomery County | 1567 | 2015 | 2204 | 0.259 | 0.365 | 62700.0 | 88200.0 | 40.7 | 12
+Prince George's County | 1567 | 2015 | 2204 | 0.259 | 0.365 | 62700.0 | 88200.0 | 40.7 | 12
+Somerset County | 648 | 907 | 910 | 0.145 | 0.203 | 25900.0 | 36400.0 | 40.4 | 16
+Wicomico County | 788 | 1061 | 1102 | 0.176 | 0.246 | 31500.0 | 44100.0 | 39.8 | 17
+Caroline County | 728 | 1001 | 1009 | 0.187 | 0.259 | 29100.0 | 40400.0 | 38.6 | 18
+Garrett County | 637 | 864 | 877 | 0.163 | 0.225 | 25500.0 | 35100.0 | 37.7 | 19
+Dorchester County | 731 | 952 | 970 | 0.187 | 0.249 | 29200.0 | 38800.0 | 32.7 | 20
+Talbot County | 957 | 1282 | 1260 | 0.245 | 0.323 | 38300.0 | 50400.0 | 31.7 | 21
+Worcester County | 764 | 1035 | 995 | 0.196 | 0.255 | 30600.0 | 39800.0 | 30.2 | 22
+Washington County | 757 | 961 | 982 | 0.168 | 0.218 | 30300.0 | 39300.0 | 29.7 | 23
+Calvert County | 1567 | 1851 | 1666 | 0.283 | 0.301 | 62700.0 | 66600.0 | 6.3 | 24
+
+--- Q6 ---
+county_name | entry_annual_pay | acs_median_household_income | entry_minus_median_household | typical_household_rent_burden
+Baltimore City | 63922.0 | 62177 | 1745.0 | 0.257
+Somerset County | 53695.0 | 64943 | -11248.0 | 0.187
+Allegany County | 46835.0 | 59603 | -12768.0 | 0.162
+Dorchester County | 46835.0 | 61839 | -15004.0 | 0.2
+Garrett County | 46835.0 | 67688 | -20853.0 | 0.136
+Caroline County | 46835.0 | 68457 | -21622.0 | 0.194
+Wicomico County | 53695.0 | 76210 | -22515.0 | 0.209
+Washington County | 54018.0 | 77747 | -23729.0 | 0.177
+Baltimore County | 63922.0 | 91768 | -27846.0 | 0.213
+Prince George's County | 72508.0 | 101798 | -29290.0 | 0.212
+Cecil County | 61524.0 | 92007 | -30483.0 | 0.18
+Kent County | 46835.0 | 80147 | -33312.0 | 0.181
+Worcester County | 46835.0 | 81745 | -34910.0 | 0.17
+Talbot County | 46835.0 | 84811 | -37976.0 | 0.178
+Harford County | 63922.0 | 112265 | -48343.0 | 0.17
+Queen Anne's County | 63922.0 | 112826 | -48904.0 | 0.172
+Frederick County | 72508.0 | 122002 | -49494.0 | 0.174
+Charles County | 72508.0 | 122816 | -50308.0 | 0.188
+St. Mary's County | 66398.0 | 119446 | -53048.0 | 0.176
+Carroll County | 63922.0 | 118211 | -54289.0 | 0.145
+Montgomery County | 72508.0 | 132450 | -59942.0 | 0.187
+Anne Arundel County | 63922.0 | 124911 | -60989.0 | 0.199
+Calvert County | 66398.0 | 133922 | -67524.0 | 0.158
+Howard County | 63922.0 | 149763 | -85841.0 | 0.168
+
+--- Q7 ---
+county_name | fmr_1br_2027 | entry_annual_pay | median_annual_pay | salary_needed_30_rule | salary_needed_50_30_20 | passes_50_30_20_at_median_pay
+Garrett County | 877 | 46835.0 | 78160.0 | 35500 | 55000 | Pass
+Allegany County | 888 | 46835.0 | 78160.0 | 36000 | 55500 | Pass
+Somerset County | 910 | 53695.0 | 79988.0 | 36500 | 56500 | Pass
+Dorchester County | 970 | 46835.0 | 78160.0 | 39000 | 58500 | Pass
+Washington County | 982 | 54018.0 | 84626.0 | 39500 | 58500 | Pass
+Worcester County | 995 | 46835.0 | 78160.0 | 40000 | 58500 | Pass
+Caroline County | 1009 | 46835.0 | 78160.0 | 40500 | 59500 | Pass
+Wicomico County | 1102 | 53695.0 | 79988.0 | 44500 | 63000 | Pass
+Kent County | 1140 | 46835.0 | 78160.0 | 46000 | 64000 | Pass
+Talbot County | 1260 | 46835.0 | 78160.0 | 50500 | 67500 | Pass
+Cecil County | 1558 | 61524.0 | 99152.0 | 62500 | 79000 | Pass
+Anne Arundel County | 1625 | 63922.0 | 106022.0 | 65000 | 82000 | Pass
+Carroll County | 1625 | 63922.0 | 106022.0 | 65000 | 82000 | Pass
+Harford County | 1625 | 63922.0 | 106022.0 | 65000 | 82000 | Pass
+Baltimore County | 1625 | 63922.0 | 106022.0 | 65000 | 82500 | Pass
+Howard County | 1625 | 63922.0 | 106022.0 | 65000 | 82500 | Pass
+Queen Anne's County | 1625 | 63922.0 | 106022.0 | 65000 | 82500 | Pass
+Baltimore City | 1625 | 63922.0 | 106022.0 | 65000 | 82500 | Pass
+St. Mary's County | 1642 | 66398.0 | 113858.0 | 66000 | 83000 | Pass
+Calvert County | 1666 | 66398.0 | 113858.0 | 67000 | 84000 | Pass
+Frederick County | 2204 | 72508.0 | 120166.0 | 88500 | 104000 | Pass
+Charles County | 2204 | 72508.0 | 120166.0 | 88500 | 104500 | Pass
+Montgomery County | 2204 | 72508.0 | 120166.0 | 88500 | 105000 | Pass
+Prince George's County | 2204 | 72508.0 | 120166.0 | 88500 | 105000 | Pass
+
+--- Q8 ---
+county_name | entry_annual_pay | fmr_studio | studio_share_of_gross | studio_passes_30_rule | half_of_2br | max_rent_50_30_20 | shared_2br_passes_50_30_20 | raise_needed_30_rule
+Washington County | 54018.0 | 894 | 0.199 | Pass | 642.0 | 849.0 | Pass | -14518.0
+Somerset County | 53695.0 | 905 | 0.202 | Pass | 572.0 | 835.0 | Pass | -17195.0
+Garrett County | 46835.0 | 853 | 0.219 | Pass | 507.0 | 637.0 | Pass | -11335.0
+Allegany County | 46835.0 | 862 | 0.221 | Pass | 507.0 | 628.0 | Pass | -10835.0
+Dorchester County | 46835.0 | 868 | 0.222 | Pass | 579.5 | 626.0 | Pass | -7835.0
+St. Mary's County | 66398.0 | 1328 | 0.24 | Pass | 893.5 | 1218.0 | Pass | -398.0
+Kent County | 46835.0 | 956 | 0.245 | Pass | 620.5 | 626.0 | Pass | -835.0
+Wicomico County | 53695.0 | 1095 | 0.245 | Pass | 714.0 | 835.0 | Pass | -9195.0
+Worcester County | 46835.0 | 990 | 0.254 | Pass | 592.0 | 644.0 | Pass | -6835.0
+Caroline County | 46835.0 | 1002 | 0.257 | Pass | 660.0 | 628.0 | Fail | -6335.0
+Talbot County | 46835.0 | 1081 | 0.277 | Pass | 710.5 | 641.0 | Fail | 3665.0
+Cecil County | 61524.0 | 1438 | 0.28 | Pass | 930.0 | 1081.0 | Pass | 976.0
+Anne Arundel County | 63922.0 | 1523 | 0.286 | Pass | 1003.0 | 1154.0 | Pass | 1078.0
+Baltimore County | 63922.0 | 1523 | 0.286 | Pass | 1003.0 | 1143.0 | Pass | 1078.0
+Carroll County | 63922.0 | 1523 | 0.286 | Pass | 1003.0 | 1147.0 | Pass | 1078.0
+Harford County | 63922.0 | 1523 | 0.286 | Pass | 1003.0 | 1147.0 | Pass | 1078.0
+Howard County | 63922.0 | 1523 | 0.286 | Pass | 1003.0 | 1143.0 | Pass | 1078.0
+Queen Anne's County | 63922.0 | 1523 | 0.286 | Pass | 1003.0 | 1143.0 | Pass | 1078.0
+Baltimore City | 63922.0 | 1523 | 0.286 | Pass | 1003.0 | 1143.0 | Pass | 1078.0
+Calvert County | 66398.0 | 1630 | 0.295 | Pass | 945.0 | 1218.0 | Pass | 602.0
+Charles County | 72508.0 | 2111 | 0.349 | Fail | 1219.0 | 1382.0 | Pass | 15992.0
+Frederick County | 72508.0 | 2111 | 0.349 | Fail | 1219.0 | 1393.0 | Pass | 15992.0
+Montgomery County | 72508.0 | 2111 | 0.349 | Fail | 1219.0 | 1377.0 | Pass | 15992.0
+Prince George's County | 72508.0 | 2111 | 0.349 | Fail | 1219.0 | 1377.0 | Pass | 15992.0
+
+--- Q9 ---
+paid_in | live_in | entry_annual_pay | fmr_1br_2027 | rent_share_of_gross
+Washington-Arlington-Alexandria DC-VA-MD-WV | Anne Arundel County | 72508.0 | 1625 | 0.269
+Washington-Arlington-Alexandria DC-VA-MD-WV | Baltimore City | 72508.0 | 1625 | 0.269
+Washington-Arlington-Alexandria DC-VA-MD-WV | Baltimore County | 72508.0 | 1625 | 0.269
+Washington-Arlington-Alexandria DC-VA-MD-WV | Carroll County | 72508.0 | 1625 | 0.269
+Washington-Arlington-Alexandria DC-VA-MD-WV | Harford County | 72508.0 | 1625 | 0.269
+Washington-Arlington-Alexandria DC-VA-MD-WV | Howard County | 72508.0 | 1625 | 0.269
+Washington-Arlington-Alexandria DC-VA-MD-WV | Queen Anne's County | 72508.0 | 1625 | 0.269

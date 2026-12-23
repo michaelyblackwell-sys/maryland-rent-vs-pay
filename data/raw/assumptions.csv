@@ -1,0 +1,10 @@
+assumption,value,note
+federal_standard_deduction,16100,2026 single filer (IRS Rev. Proc. 2025-32)
+social_security_rate,0.062,Employee Social Security share
+social_security_wage_base,184500,2026 wage cap for Social Security tax
+medicare_rate,0.0145,Employee Medicare share (the extra 0.9% starts above $200k)
+md_standard_deduction,3400,Maryland flat standard deduction for 2026 (Comptroller 2026 withholding guide; $3,350 in 2025)
+md_personal_exemption,3200,Single filer with income under $100k
+rent_rule_share_of_gross,0.30,Classic 30% rule on gross pay
+needs_share_of_take_home,0.50,50/30/20 rule: needs bucket is half of take-home pay
+other_needs_monthly,900,"Non-housing needs for one person (food, transport, insurance, phone, minimum debt); edit to test"

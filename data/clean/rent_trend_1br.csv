@@ -1,0 +1,73 @@
+county_fips,county_name,region,fmr_fiscal_year,fmr_1br,rent_share_of_2025_entry_pay,salary_needed_30_rule
+24001,Allegany County,Western Maryland,2022,606,0.155,24200.0
+24001,Allegany County,Western Maryland,2026,823,0.211,32900.0
+24001,Allegany County,Western Maryland,2027,888,0.228,35500.0
+24003,Anne Arundel County,Central Maryland,2022,1124,0.211,45000.0
+24003,Anne Arundel County,Central Maryland,2026,1511,0.284,60400.0
+24003,Anne Arundel County,Central Maryland,2027,1625,0.305,65000.0
+24510,Baltimore City,Central Maryland,2022,1124,0.211,45000.0
+24510,Baltimore City,Central Maryland,2026,1511,0.284,60400.0
+24510,Baltimore City,Central Maryland,2027,1625,0.305,65000.0
+24005,Baltimore County,Central Maryland,2022,1124,0.211,45000.0
+24005,Baltimore County,Central Maryland,2026,1511,0.284,60400.0
+24005,Baltimore County,Central Maryland,2027,1625,0.305,65000.0
+24009,Calvert County,Southern Maryland,2022,1567,0.283,62700.0
+24009,Calvert County,Southern Maryland,2026,1851,0.335,74000.0
+24009,Calvert County,Southern Maryland,2027,1666,0.301,66600.0
+24011,Caroline County,Upper Shore,2022,728,0.187,29100.0
+24011,Caroline County,Upper Shore,2026,1001,0.256,40000.0
+24011,Caroline County,Upper Shore,2027,1009,0.259,40400.0
+24013,Carroll County,Central Maryland,2022,1124,0.211,45000.0
+24013,Carroll County,Central Maryland,2026,1511,0.284,60400.0
+24013,Carroll County,Central Maryland,2027,1625,0.305,65000.0
+24015,Cecil County,Susquehanna,2022,1071,0.209,42800.0
+24015,Cecil County,Susquehanna,2026,1520,0.296,60800.0
+24015,Cecil County,Susquehanna,2027,1558,0.304,62300.0
+24017,Charles County,Southern Maryland,2022,1567,0.259,62700.0
+24017,Charles County,Southern Maryland,2026,2015,0.333,80600.0
+24017,Charles County,Southern Maryland,2027,2204,0.365,88200.0
+24019,Dorchester County,Upper Shore,2022,731,0.187,29200.0
+24019,Dorchester County,Upper Shore,2026,952,0.244,38100.0
+24019,Dorchester County,Upper Shore,2027,970,0.249,38800.0
+24021,Frederick County,Capital Region,2022,1567,0.259,62700.0
+24021,Frederick County,Capital Region,2026,2015,0.333,80600.0
+24021,Frederick County,Capital Region,2027,2204,0.365,88200.0
+24023,Garrett County,Western Maryland,2022,637,0.163,25500.0
+24023,Garrett County,Western Maryland,2026,864,0.221,34600.0
+24023,Garrett County,Western Maryland,2027,877,0.225,35100.0
+24025,Harford County,Susquehanna,2022,1124,0.211,45000.0
+24025,Harford County,Susquehanna,2026,1511,0.284,60400.0
+24025,Harford County,Susquehanna,2027,1625,0.305,65000.0
+24027,Howard County,Central Maryland,2022,1124,0.211,45000.0
+24027,Howard County,Central Maryland,2026,1511,0.284,60400.0
+24027,Howard County,Central Maryland,2027,1625,0.305,65000.0
+24029,Kent County,Upper Shore,2022,785,0.201,31400.0
+24029,Kent County,Upper Shore,2026,1137,0.291,45500.0
+24029,Kent County,Upper Shore,2027,1140,0.292,45600.0
+24031,Montgomery County,Capital Region,2022,1567,0.259,62700.0
+24031,Montgomery County,Capital Region,2026,2015,0.333,80600.0
+24031,Montgomery County,Capital Region,2027,2204,0.365,88200.0
+24033,Prince George's County,Capital Region,2022,1567,0.259,62700.0
+24033,Prince George's County,Capital Region,2026,2015,0.333,80600.0
+24033,Prince George's County,Capital Region,2027,2204,0.365,88200.0
+24035,Queen Anne's County,Upper Shore,2022,1124,0.211,45000.0
+24035,Queen Anne's County,Upper Shore,2026,1511,0.284,60400.0
+24035,Queen Anne's County,Upper Shore,2027,1625,0.305,65000.0
+24039,Somerset County,Lower Shore,2022,648,0.145,25900.0
+24039,Somerset County,Lower Shore,2026,907,0.203,36300.0
+24039,Somerset County,Lower Shore,2027,910,0.203,36400.0
+24037,St. Mary's County,Southern Maryland,2022,1126,0.204,45000.0
+24037,St. Mary's County,Southern Maryland,2026,1672,0.302,66900.0
+24037,St. Mary's County,Southern Maryland,2027,1642,0.297,65700.0
+24041,Talbot County,Upper Shore,2022,957,0.245,38300.0
+24041,Talbot County,Upper Shore,2026,1282,0.328,51300.0
+24041,Talbot County,Upper Shore,2027,1260,0.323,50400.0
+24043,Washington County,Western Maryland,2022,757,0.168,30300.0
+24043,Washington County,Western Maryland,2026,961,0.213,38400.0
+24043,Washington County,Western Maryland,2027,982,0.218,39300.0
+24045,Wicomico County,Lower Shore,2022,788,0.176,31500.0
+24045,Wicomico County,Lower Shore,2026,1061,0.237,42400.0
+24045,Wicomico County,Lower Shore,2027,1102,0.246,44100.0
+24047,Worcester County,Lower Shore,2022,764,0.196,30600.0
+24047,Worcester County,Lower Shore,2026,1035,0.265,41400.0
+24047,Worcester County,Lower Shore,2027,995,0.255,39800.0
