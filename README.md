@@ -4,6 +4,8 @@ Rent for a one-bedroom compared with entry-level analyst pay in all 24 Maryland 
 
 **Tools:** SQL (SQLite), Python for loading, Power BI for the dashboard.
 
+**Live map:** https://michaelyblackwell-sys.github.io/rent-vs-pay.html (click a county for the salary it takes to rent there on your own, or try your own salary)
+
 **Code and data:** https://github.com/michaelyblackwell-sys/maryland-rent-vs-pay
 
 ## The question
