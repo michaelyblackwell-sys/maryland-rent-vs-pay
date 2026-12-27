@@ -4,7 +4,7 @@ Rent for a one-bedroom compared with entry-level analyst pay in all 24 Maryland 
 
 **Tools:** SQL (SQLite), Python for loading, Power BI for the dashboard.
 
-**Live map:** https://michaelyblackwell-sys.github.io/rent-vs-pay.html (click a county for the salary it takes to rent there on your own, or try your own salary)
+**Live map:** https://michaelyblackwell-sys.github.io/rent-vs-pay.html (works from pay after taxes; pick a 30% or 40% limit, click a county for the salary it takes to rent there on your own, or try your own salary)
 
 **Code and data:** https://github.com/michaelyblackwell-sys/maryland-rent-vs-pay
 
@@ -12,14 +12,16 @@ Rent for a one-bedroom compared with entry-level analyst pay in all 24 Maryland 
 
 If you land your first analyst job in Maryland, which counties can you afford to live in on your own?
 
-Two common budgeting rules are tested:
+Two common budgeting rules are tested, plus an after-tax version of the first:
 
-- **30% rule:** rent should be no more than 30% of gross pay.
+- **30% rule:** rent should be no more than 30% of gross pay. This is HUD's guideline and the main test here.
+- **30% or 40% of take-home pay:** the same idea after federal, Maryland, county and payroll taxes. The live map uses this one. 30% is the cautious limit, and 40% is for a leaner budget.
 - **50/30/20 rule:** needs (rent plus other essentials) should be no more than 50% of take-home pay.
 
 ## Key findings
 
 - **10 of 24 jurisdictions pass the 30% rule** at entry-level analyst pay. They are the three Western Maryland counties, six of the nine Eastern Shore counties (all but Cecil, Queen Anne's and Talbot) and St. Mary's County.
+- **After taxes, only 4 of 24 pass at 30%.** They are Allegany, Garrett, Washington and Somerset counties. At 40% of take-home pay, 19 of 24 pass, and only Talbot County and the four DC-suburb counties miss.
 - **The Baltimore metro just misses.** A one-bedroom at $1,625 a month is 30.5% of entry pay, about $27 a month over the line.
 - **The DC suburbs are the hardest.** In Montgomery, Prince George's, Frederick and Charles, rent takes 36.5% of entry pay. Passing the 30% rule there takes about $88,500 a year.
 - **No county passes 50/30/20 at entry pay** once $900 a month of other essentials is counted, but every county passes at the median analyst wage. The salary needed runs from about $55,000 in Garrett County to $82,500 around Baltimore and $105,000 in the DC suburbs.
@@ -29,6 +31,8 @@ Two common budgeting rules are tested:
 ## Recommendations
 
 Each one comes from the findings above; the supporting numbers are in queries Q7 to Q9 of `sql/03_questions.sql` and in `results/query_results.txt`.
+
+They use the 30% rule on pay before taxes unless they say otherwise. After taxes the bar is higher: renting alone in Baltimore City takes about $89,100 a year to keep rent at 30% of take-home pay, or about $63,600 at 40%. Entry pay there is $63,922, so it only just clears the leaner limit.
 
 **For an entry-level analyst choosing where to live**
 
@@ -55,7 +59,7 @@ Interactive Power BI report: (link to be added once published)
 | Median gross rent and median household income, 2020-2024 | Census Bureau American Community Survey 5-year estimates (via Maryland Department of Planning) | Newest county-level ACS release; the 2021-2025 release is due January 2027 |
 | Analyst wages, 2025 (10th percentile, median, 90th percentile) | BLS Occupational Employment and Wage Statistics, May 2025, as published by O*NET OnLine | Only source with local percentile wages; the 10th percentile is a conservative entry-level wage |
 | County to wage-area mapping | BLS OEWS Maryland county list, May 2025 | Matches each county to the metro area BLS reports wages for |
-| 2026 income tax | IRS 2026 brackets, Maryland Comptroller 2026 withholding memo, Maryland Department of Legislative Services 2026 county rates | Needed for take-home pay in the 50/30/20 test |
+| 2026 income tax | IRS 2026 brackets, Maryland Comptroller 2026 withholding memo, Maryland Department of Legislative Services 2026 county rates | Needed for take-home pay in the after-tax and 50/30/20 tests |
 
 Full links, and a log of how every figure was checked against the official source, are in [docs/sources.md](docs/sources.md). All source figures were verified on December 23, 2026.
 
@@ -65,7 +69,8 @@ Full links, and a log of how every figure was checked against the official sourc
 2. **Rent** is HUD's FY2027 one-bedroom Fair Market Rent, which includes utilities.
 3. **Take-home pay** is estimated in SQL for a single filer: federal and Maryland brackets, the county's local income tax (graduated in Anne Arundel and Frederick) and FICA, with standard deductions only.
 4. **50/30/20** passes when rent plus other essentials ($900 a month by default, editable in `data/raw/assumptions.csv`) is no more than half of take-home pay.
-5. A salary grid from $30,000 to $200,000 in $500 steps finds the lowest salary that passes each rule in each county.
+5. **The after-tax test** compares rent with 30% and 40% of that take-home pay, using `rent_share_of_take_home` in the main table. The live map runs the same tax estimate in the browser to find the lowest salary that passes, rounded up to the next $100.
+6. A salary grid from $30,000 to $200,000 in $500 steps finds the lowest salary that passes the 30% rule (before taxes) and 50/30/20 in each county.
 
 ## Repository layout
 
