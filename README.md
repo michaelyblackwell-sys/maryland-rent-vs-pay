@@ -2,7 +2,7 @@
 
 Rent for a one-bedroom compared with entry-level analyst pay in all 24 Maryland jurisdictions (23 counties and Baltimore City), using public data from HUD, the Census Bureau and the Bureau of Labor Statistics.
 
-**Tools:** SQL (SQLite), Python for loading, Power BI for the dashboard.
+**Tools:** SQL (SQLite), Python for loading, and an interactive web map.
 
 **Live map:** https://michaelyblackwell-sys.github.io/rent-vs-pay.html (works from pay after taxes; pick a 30% or 40% limit, click a county for the salary it takes to rent there on your own, or try your own salary)
 
@@ -47,10 +47,6 @@ They use the 30% rule on pay before taxes unless they say otherwise. After taxes
 6. **DC-suburb employers face a $16,000 gap that pay alone won't close cheaply.** Hybrid or remote schedules that let hires live in the Baltimore area, or a housing stipend, are cheaper levers than a 22% raise to $88,500.
 7. **Check entry pay bands against rent, not just against other employers.** One-bedroom rents rose roughly 30% to 47% from FY2022 to FY2027 in 23 of 24 jurisdictions, so a band that hasn't grown at that pace buys less housing than it did in 2022.
 
-## Dashboard
-
-Interactive Power BI report: (link to be added once published)
-
 ## Data sources
 
 | Data | Source | Why this one |
@@ -76,14 +72,13 @@ Full links, and a log of how every figure was checked against the official sourc
 
 ```
 data/raw/        source tables as collected, one CSV per source
-data/clean/      tables the dashboard reads
+data/clean/      cleaned tables with the results
 sql/01_schema.sql      tables
 sql/02_views.sql       analysis views (pay, taxes, pass/fail, salary needed, trend)
 sql/03_questions.sql   the questions above, one query each
 scripts/build.py       loads the CSVs into SQLite, runs the SQL, exports data/clean/
 results/query_results.txt   output of every query
 docs/sources.md             source links and verification log
-docs/dashboard_plan.md      Power BI page plan and build steps
 ```
 
 To rebuild: `python3 scripts/build.py > results/query_results.txt` (Python 3 standard library only, nothing to install). The script recreates `rent_vs_pay.db`, which is left out of the repo because it is rebuilt from the CSVs.
@@ -93,7 +88,7 @@ To rebuild: `python3 scripts/build.py > results/query_results.txt` (Python 3 sta
 | Column | Meaning |
 |---|---|
 | county_fips, county_name, region | Jurisdiction and its Maryland region |
-| map_location | "County, Maryland" text for Power BI's map |
+| map_location | "County, Maryland" text for mapping tools |
 | wage_area | BLS metro or nonmetro area used for pay |
 | fmr_studio_2027, fmr_1br_2027 | HUD FY2027 Fair Market Rent, monthly |
 | acs_median_gross_rent, acs_median_household_income | Census ACS 2020-2024 |
