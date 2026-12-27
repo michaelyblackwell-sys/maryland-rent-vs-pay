@@ -50,5 +50,5 @@ Values were collected on December 21, 2026 and checked against the official sour
 Effect of the two changes: estimated take-home pay rose by about $4 a year. No pass or fail result, salary-needed figure or headline finding changed.
 
 Notes:
-- The HUD Excel file (FY27_FMRs.xlsx) couldn't be downloaded from the build environment, so the published schedule PDFs were used instead. They carry the same figures.
+- I used HUD's published schedule PDFs for the check, not the Excel file (FY27_FMRs.xlsx).
 - Census API access needs a key, so ACS values were checked on the Maryland Department of Planning's copies of the Census tables. Anyone repeating the check can pull B25064 and B19013 for Maryland counties from data.census.gov.
