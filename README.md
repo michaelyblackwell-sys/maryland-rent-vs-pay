@@ -1,6 +1,6 @@
 # Can an entry-level analyst afford to rent in Maryland?
 
-Rent for a one-bedroom compared with entry-level analyst pay in all 24 Maryland jurisdictions (23 counties and Baltimore City), using public data from HUD, the Census Bureau and the Bureau of Labor Statistics.
+I'm looking for my first analyst job, and I live near Baltimore, so I wanted to know where in Maryland that kind of salary would let me live on my own. This compares one-bedroom rent with entry-level analyst pay in all 24 jurisdictions (23 counties and Baltimore City), using public data from HUD, the Census Bureau and the Bureau of Labor Statistics.
 
 **Tools:** SQL (SQLite), Python for loading, and an interactive web map.
 
@@ -12,9 +12,9 @@ Rent for a one-bedroom compared with entry-level analyst pay in all 24 Maryland 
 
 If you land your first analyst job in Maryland, which counties can you afford to live in on your own?
 
-Two common budgeting rules are tested, plus an after-tax version of the first:
+I tested two common budgeting rules, plus an after-tax version of the first (nobody pays rent with their gross salary):
 
-- **30% rule:** rent should be no more than 30% of gross pay. This is HUD's guideline and the main test here.
+- **30% rule:** rent should be no more than 30% of gross pay. This is HUD's guideline, and it's the main test here.
 - **30% or 40% of take-home pay:** the same idea after federal, Maryland, county and payroll taxes. The live map uses this one. 30% is the cautious limit, and 40% is for a leaner budget.
 - **50/30/20 rule:** needs (rent plus other essentials) should be no more than 50% of take-home pay.
 
@@ -30,16 +30,16 @@ Two common budgeting rules are tested, plus an after-tax version of the first:
 
 ## Recommendations
 
-Each one comes from the findings above; the supporting numbers are in queries Q7 to Q9 of `sql/03_questions.sql` and in `results/query_results.txt`.
+This is what I would do with these numbers, first as the analyst and then as the employer. The queries behind them are Q7 to Q9 of `sql/03_questions.sql` and in `results/query_results.txt`.
 
-They use the 30% rule on pay before taxes unless they say otherwise. After taxes the bar is higher: renting alone in Baltimore City takes about $89,100 a year to keep rent at 30% of take-home pay, or about $63,600 at 40%. Entry pay there is $63,922, so it only just clears the leaner limit.
+I use the 30% rule on pay before taxes unless I say otherwise. After taxes the bar is higher: renting alone in Baltimore City takes about $89,100 a year to keep rent at 30% of take-home pay, or about $63,600 at 40%. Entry pay there is $63,922, so it only just clears the leaner limit.
 
 **For an entry-level analyst choosing where to live**
 
 1. **In the Baltimore area, take a studio or negotiate about $1,100 more.** A one-bedroom misses the 30% rule by $27 a month at entry pay ($63,922), but a studio at $1,523 is 28.6% of pay, and an offer of $65,000 clears the rule for a one-bedroom.
 2. **Share a two-bedroom if you follow 50/30/20.** No county passes 50/30/20 for a one-bedroom on entry pay, but half of a two-bedroom fits the needs budget in 22 of 24 jurisdictions. In the Baltimore area, half is $1,003 against a limit of about $1,145.
-3. **Earn DC-area pay and rent in the Baltimore area.** DC-area entry pay ($72,508) puts a Baltimore-area one-bedroom at 26.9% of pay, compared with 36.5% for living in the DC suburbs. Howard and Anne Arundel counties sit between the two job markets, so check the commute before deciding.
-4. **Don't plan on living alone in the DC suburbs at entry pay.** A one-bedroom there takes $88,500, about $16,000 more than entry pay. Even a studio is 34.9% of pay; half of a two-bedroom ($1,219) is the option that fits.
+3. **Earn DC-area pay and rent in the Baltimore area, if you can stand the commute.** DC-area entry pay ($72,508) puts a Baltimore-area one-bedroom at 26.9% of pay, compared with 36.5% for living in the DC suburbs. Howard and Anne Arundel counties sit between the two job markets, so check the commute before deciding.
+4. **I wouldn't plan on living alone in the DC suburbs at entry pay.** A one-bedroom there takes $88,500, about $16,000 more than entry pay. Even a studio is 34.9% of pay; half of a two-bedroom ($1,219) is the option that fits.
 
 **For an employer hiring entry-level analysts**
 
