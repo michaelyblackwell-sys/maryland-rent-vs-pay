@@ -4,7 +4,7 @@ I'm looking for my first analyst job, and I live near Baltimore, so I wanted to 
 
 **Tools:** SQL (SQLite), Python for loading, and an interactive web map.
 
-**Live map:** https://michaelyblackwell-sys.github.io/rent-vs-pay.html (works from pay after taxes; pick a 30% or 40% limit, click a county for the salary it takes to rent there on your own, or try your own salary)
+**Live map:** https://michaelyblackwell.com/rent-vs-pay.html (works from pay after taxes; pick a 30% or 40% limit, click a county for the salary it takes to rent there on your own, or try your own salary)
 
 **Code and data:** https://github.com/michaelyblackwell-sys/maryland-rent-vs-pay
 
